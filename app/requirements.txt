@@ -2,6 +2,6 @@ streamlit==1.54.0
 pandas==2.1.4
 boto3==1.34.10
 plotly==5.18.0
-pyarrow==14.0.2
+pyarrow==26.0.1
 python-dotenv==1.2.2
 openpyxl==3.1.2
